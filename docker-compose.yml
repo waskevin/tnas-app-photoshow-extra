@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/linuxserver/photoshow:48aabb98-ls158
+    ports:
+      - "80"
+    volumes:
+      - ./app-data:/config
+    restart: unless-stopped
